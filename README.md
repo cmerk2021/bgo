@@ -5,6 +5,8 @@ Run and manage background tasks (`bg` + `go`). Linux only.
 Each task runs in its own PTY under a small detached supervisor process, so it
 survives your shell, keeps logging, and can be attached to later.
 
+![A GIF showing bgo's usage](./bgo-demo.gif)
+
 ## Install
 
     go install github.com/cmerk2021/bgo@latest
