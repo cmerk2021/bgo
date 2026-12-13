@@ -9,6 +9,16 @@ survives your shell, keeps logging, and can be attached to later.
 
 ## Install
 
+### CMAM Install (Recommended)
+
+If you have [CMAM](https://github.com/cmerk2021/cmam) (an easy to use package manager for my apps) installed, just run:
+
+```
+cmam install bgo
+```
+
+### From source
+
     go install github.com/cmerk2021/bgo@latest
 
 Or from a checkout: `go install .` / `go build -o bgo .`
@@ -45,8 +55,3 @@ Example:
 
     go test ./...
 
-## Releases
-
-Pushing a tag like `v0.1.0` triggers GitHub Actions to run GoReleaser, which
-publishes linux/amd64 and linux/arm64 binaries (plus checksums) to the GitHub
-release. To try a build locally: `goreleaser release --snapshot --clean`.
