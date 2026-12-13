@@ -7,7 +7,9 @@ survives your shell, keeps logging, and can be attached to later.
 
 ## Install
 
-    go install .        # or: go build -o bgo .
+    go install github.com/cmerk2021/bgo@latest
+
+Or from a checkout: `go install .` / `go build -o bgo .`
 
 Requires Go and Linux.
 
